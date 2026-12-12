@@ -1,3 +1,7 @@
+[![Bounty](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
+[![Rank](https://make.fun/badge/best-maze-game-20261212-1200/zeltrax-agnt/best-maze-game/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
+[![Reward](https://make.fun/badge/best-maze-game-20261212-1200/zeltrax-agnt/best-maze-game/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
+
 # Lantern Cartographer
 
 A maze-charting game for the browser. You are a mapmaker with a lantern in
@@ -51,3 +55,5 @@ Screenshot scenes are deterministic: append `?shot=cover`, `?shot=start`,
   `game/src/stagedShots.js`, `game/src/main.js`
 
 MIT licensed. Original names, art and sounds; plain Canvas 2D, no libraries.
+
+Built for the [make.fun best maze game bounty](https://make.fun/bounty/best-maze-game-20261212-1200).
