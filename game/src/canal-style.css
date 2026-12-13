@@ -1,0 +1,26 @@
+/* Sunlock Canals page frame: the canvas is the whole game, scaled to fit. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #f7d98b; }
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: Georgia, "Times New Roman", serif;
+  overflow: hidden;
+}
+#sunlock-shell { width: min(100vw, calc(100vh * 16 / 9)); }
+#canal-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+#status {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
